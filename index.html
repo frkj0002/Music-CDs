@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music CDs</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/cd.js" type="module"></script>
+</head>
+
+<body>
+    <header>
+        <h1>Music CDs</h1>
+    </header>
+    <main>
+        <form id="frmCD">
+            <div>
+                <label for="txtAuthor">Author</label>
+                <input type="text" id="txtAuthor">
+            </div>
+            <div>
+                <label for="txtTitle">Title</label>
+                <input type="text" id="txtTitle">
+            </div>
+            <div>
+                <label for="txtYear">Year</label>
+                <input type="text" id="txtYear">
+            </div>
+            <button id="addBtn" type="submit">Add</button>
+        </form>
+        <table>
+            <thead>
+                <tr>
+                    <th>Author</th>
+                    <th>Title</th>
+                    <th>Year</th>
+                    <th></th>
+                </tr>
+            </thead>
+            <tbody id="cdTable"></tbody>
+        </table>
+
+        <template id="cd_row_template">
+            <tr>
+                <td id="author"></td>
+                <td id="title"></td>
+                <td id="year"></td>
+                <td>
+                    <button id="deleteBtn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                            viewBox="0 0 20 20">
+                            <path
+                                d="M5.5 5.5A.5.5 0 0 1 6 6v6a.5.5 0 0 1-1 0V6a.5.5 0 0 1 .5-.5zm2.5.5a.5.5 0 0 0-1 0v6a.5.5 0 0 0 1 0V6zm2 .5a.5.5 0 0 1 .5-.5h.001a.5.5 0 0 1 .499.5v6a.5.5 0 0 1-1 0V6z" />
+                            <path fill-rule="evenodd" d="M14.5 3a1 1 0 0 1-1 1H13v9a2 2 0 0 1-2 
+                                  2H5a2 2 0 0 1-2-2V4h-.5a1 1 0 1 
+                                  1 0-2H5V1a1 1 0 0 1 1-1h4a1 1 0 0 
+                                  1 1 1v1h2.5a1 1 0 0 1 1 1zM6 1v1h4V1H6zM4.118 
+                                  4 4 13a1 1 0 0 0 1 1h6a1 1 0 0 0 
+                                  1-1V4H4.118z" />
+                        </svg>
+                    </button>
+                </td>
+            </tr>
+        </template>
+    </main>
+</body>
+
+</html>

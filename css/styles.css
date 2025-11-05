@@ -1,0 +1,68 @@
+@import "variables.css";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fontMain);
+    width: 60%;
+    padding: 2rem;
+
+    main {
+        padding: 2rem;
+    }
+
+    header {
+        color: var(--colorTxtHeader);
+        background-color: var(--colorAccent);
+    }
+
+    form {
+        display: flex;
+        flex-flow: column;
+        gap: 1rem;
+        padding-bottom: 2rem;
+
+        > div {
+            display: flex;
+            justify-content: space-between;
+
+            #txtAuthor, #txtTitle {
+                width: 85%;
+            }
+        }
+
+        button {
+            padding: 0.6rem;
+            color: var(--colorAccent);
+            background-color: var(--colorBgButton);
+            border: 1px solid black;
+            border-radius: 0.2rem;
+            font-size: 1.3rem;
+            width: fit-content;
+            cursor: pointer;
+        }
+    }
+    table {
+        border: 1px solid var(--colorAccent);
+        width: 100%;
+
+        thead > tr > th {
+            color: var(--colorTxtHeader);
+            background-color: var(--colorAccent);
+            padding: 0.2rem 0.5rem;
+            text-align: start;
+            font-weight: 500;
+            font-size: 1.2rem;
+        }
+        #deleteBtn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: red;
+        }
+    }
+}
